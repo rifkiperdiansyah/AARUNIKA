@@ -123,16 +123,25 @@
              z-index: 3;
             pointer-events: none; /* Let clicks pass through to carousel */
         }
-
+/* medsos Section */
+        .medsos-section{
+            background-image: url(../img/img.png);
+            margin-top: -195px;
+            padding-top: 250px !important;
+            background-repeat: no-repeat; /* Supaya tidak diulang */
+            background-size: cover;       /* Menyesuaikan ukuran */
+            z-index: 5;
+        }
         /* About Section */
         .about-section{
             background-image: url(../img/img.png);
-            margin-top: -200px;
+            margin-top: -240px;
             padding-top: 190px !important;
             background-repeat: no-repeat; /* Supaya tidak diulang */
             background-size: cover;       /* Menyesuaikan ukuran */
             z-index: 5;
         }
+
       
         .discover-link {
             border-bottom: 2px solid #000;
@@ -149,6 +158,7 @@
         /* River Cards */
         .card-daftar {
             background: url(../img/ss.jpg);
+            
         }
         .river-card {
             position: relative;
@@ -220,6 +230,9 @@
             background: linear-gradient(135deg, #547141 0%, #1a1e24 100%);
             position: relative;
         }
+        .site-footer {
+            background: linear-gradient(135deg, #547141 0%, #1a1e24 100%);
+        }
         .gradesungai {
             margin-bottom: 150px;
         }
@@ -247,6 +260,7 @@
         }
         .cikandang {
             background: linear-gradient(135deg, #547141 0%, #1a1e24 100%);
+            padding-bottom: 170px !important;
         }
 
         /* Main Galeri section — bigger coverflow showcase with photos + videos */
